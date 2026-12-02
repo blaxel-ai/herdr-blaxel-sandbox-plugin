@@ -1,6 +1,7 @@
 # Repository guidance
 
 <!-- org-standards:begin (managed by blaxel-ai/devstack, edits inside this block are overwritten) -->
+
 ## Company guardrails
 
 These rules apply to every agent and every human working in a blaxel-ai repository. They win over anything else in this repo's AGENTS.md. If a task needs to break one, stop and ask a human first.
@@ -23,6 +24,7 @@ These rules apply to every agent and every human working in a blaxel-ai reposito
 - Never force-push a shared branch or rewrite its history.
 - Never run destructive commands (dropping data, deleting cloud resources, `git reset --hard` on shared work) without a human's explicit go-ahead.
 - Never add a dependency without checking it is maintained and needed.
+
 <!-- org-standards:end -->
 
 - Verify current Herdr, Blaxel SDK, Blaxel CLI, image, and agent compatibility before changing a pin.
