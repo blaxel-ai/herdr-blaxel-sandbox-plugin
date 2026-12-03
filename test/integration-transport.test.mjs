@@ -42,10 +42,7 @@ test("attributes control-plane and sandbox uploads without changing authenticati
       1,
     );
     assert.match(tokens[0], /^blaxel\/sdk\/typescript\//);
-    assert.equal(
-      request.headers.get("x-blaxel-authorization"),
-      "Bearer test-only",
-    );
+    assert.equal(request.headers.get("authorization"), "Bearer test-only");
     assert.equal(
       request.headers.get("x-blaxel-workspace"),
       "example-workspace",

@@ -9,7 +9,7 @@ import {
 class FakeSettings {
   get headers() {
     return {
-      "x-blaxel-authorization": "Bearer test-only",
+      authorization: "Bearer test-only",
       "x-blaxel-workspace": "example",
       "User-Agent":
         "blaxel/sdk/typescript/0.3.11 (darwin/arm64) blaxel/abc1234",
@@ -40,7 +40,7 @@ test("leaves every other header untouched", () => {
   const rest = { ...target.headers };
   delete rest["User-Agent"];
   assert.deepEqual(rest, {
-    "x-blaxel-authorization": "Bearer test-only",
+    authorization: "Bearer test-only",
     "x-blaxel-workspace": "example",
   });
 });
